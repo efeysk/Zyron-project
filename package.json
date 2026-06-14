@@ -1,0 +1,26 @@
+{
+  "name": "Zyron project",
+  "version": "1.0.0",
+  "description": "Zyron project",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "proot",
+    "ubuntu",
+    "terminal",
+    "websocket",
+    "interactive",
+    "shell"
+  ],
+  "author": "efeysk",
+  "license": "ISC",
+  "dependencies": {
+    "docker": "^1.0.0",
+    "ws": "^8.18.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
